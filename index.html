@@ -1,0 +1,710 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Greatown Hotel &amp; Resort — Abuja, Nigeria</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-sand': '#E6D3B4',
+        'on-warm-sand': '#1E2420',
+        'muted-gold': '#9A7B4F',
+        'star-yellow': '#E8A317',
+        'border-hairline': '#E5E0D6',
+        'border-outline-btn': '#5B645E',
+        'light-primary': '#1B2A22',
+        'light-on-primary': '#FFFFFF',
+        'light-surface': '#FAF8F4',
+        'light-on-surface': '#1E2420',
+        'light-surface-variant': '#FFFFFF',
+        'light-on-surface-variant': '#5B645E',
+        'light-outline': '#E5E0D6',
+        'dark-primary': '#E6D3B4',
+        'dark-on-primary': '#1E2420',
+        'dark-surface': '#1B2A22',
+        'dark-on-surface': '#FAF8F4',
+        'dark-surface-variant': '#24362C',
+        'dark-on-surface-variant': '#D3DBD5',
+        'dark-outline': '#3D4F44',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '6px',
+        'md': '10px',
+        'lg': '10px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        'section-mobile': '56px',
+        'section': '80px',
+        'container-padding': '24px',
+      },
+      fontFamily: {
+        'display': ['"Allura"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Hanken Grotesk"', 'sans-serif'],
+        'eyebrow': ['"Hanken Grotesk"', 'sans-serif'],
+        'label': ['"Hanken Grotesk"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-script': ['36px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '400' }],
+        'display-script-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['34px', { lineHeight: '42px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['12px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'eyebrow': ['12px', { lineHeight: '16px', letterSpacing: '1.8px', fontWeight: '500' }],
+        'label-btn': ['12px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Allura&amp;family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&amp;family=Hanken+Grotesk:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,300,0..1,0&amp;display=swap" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+    }
+    .star-filled {
+      font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+    }
+  </style>
+<style></style></head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased" data-new-gr-c-s-check-loaded="14.1353.0" data-gr-ext-installed data-new-gr-c-s-loaded="14.1353.0">
+
+  <!-- Sticky Header (light cream bar over hero, solid cream with shadow on scroll) -->
+  <header id="site-header" class="fixed top-0 inset-x-0 z-40 transition-colors duration-state-change bg-light-surface/95 border-b border-light-outline">
+    <div class="max-w-[1200px] mx-auto px-container-padding h-20 flex items-center justify-between gap-md">
+      <a href="#top" class="flex items-center gap-md shrink-0">
+        <span class="material-symbols-outlined text-2xl text-muted-gold" aria-hidden="true">spa</span>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-lg leading-none text-light-on-surface tracking-tight">Greatown</span>
+          <span class="font-eyebrow text-eyebrow uppercase text-light-on-surface-variant leading-none mt-1">Hotel &amp; Resort</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-2xl" aria-label="Primary">
+        <a href="#rooms" class="font-eyebrow text-eyebrow uppercase text-light-on-surface hover:text-muted-gold transition-colors duration-state-change">Rooms</a>
+        <a href="#experiences" class="font-eyebrow text-eyebrow uppercase text-light-on-surface hover:text-muted-gold transition-colors duration-state-change">Experiences</a>
+        <a href="#dining" class="font-eyebrow text-eyebrow uppercase text-light-on-surface hover:text-muted-gold transition-colors duration-state-change">Dining</a>
+        <a href="#reviews" class="font-eyebrow text-eyebrow uppercase text-light-on-surface hover:text-muted-gold transition-colors duration-state-change">Reviews</a>
+        <a href="#contact" class="font-eyebrow text-eyebrow uppercase text-light-on-surface hover:text-muted-gold transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-sm shrink-0">
+        <a href="#booking" class="bg-light-primary text-light-on-primary px-lg lg:px-xl py-md rounded-sm font-label text-label-btn uppercase whitespace-nowrap transition-opacity duration-state-change hover:opacity-90">
+          <span data-design-text-token="label-btn">Book Now</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Open menu" class="lg:hidden w-10 h-10 rounded-sm border border-light-outline bg-light-surface-variant flex items-center justify-center text-light-on-surface">
+          <span class="material-symbols-outlined text-xl" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-light-surface border-t border-light-outline px-container-padding py-xl">
+      <nav class="flex flex-col gap-lg" aria-label="Mobile navigation">
+        <a href="#rooms" class="font-eyebrow text-eyebrow uppercase text-light-on-surface">Rooms &amp; Suites</a>
+        <a href="#experiences" class="font-eyebrow text-eyebrow uppercase text-light-on-surface">Experiences</a>
+        <a href="#dining" class="font-eyebrow text-eyebrow uppercase text-light-on-surface">Dining &amp; Pool</a>
+        <a href="#reviews" class="font-eyebrow text-eyebrow uppercase text-light-on-surface">Guest Reviews</a>
+        <a href="#contact" class="font-eyebrow text-eyebrow uppercase text-light-on-surface">Location &amp; Hours</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Full-Bleed Hero -->
+    <section class="relative min-h-[620px] lg:min-h-[700px] flex items-center pt-24 pb-28 lg:pb-36 overflow-hidden">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrB1FfJXkFQkBe29cg7s07jiv9_e0izoNvEX0m3GLxLVIc55_qZx16h4gKxAdD2t42hjRDgXeaDF-xrmKjkuAT5b9gJEtJoKqZgpg3HF_MZIMJ5FZFpcHpIKfP59HrXyxNZs7tOpVCITaq_OoDSnCT3-CR7KwbXr9GA7KzUNF8F_Q_H3l-g6p23ueXbiLRwzbYWLxsr1hpxEiLTMf4MsGSMQ78LTmgSOkrUYKyfwsl_q-ocoz-ZZgc_Anw" alt="Greatown Hotel and Resort infinity pool overlooking the Atlantic Ocean at golden hour in Key West" class="absolute inset-0 w-full h-full object-cover">
+      <div class="absolute inset-0 bg-gradient-to-r from-light-surface via-light-surface/90 to-light-surface/20"></div>
+
+      <div class="relative z-10 max-w-[1200px] w-full mx-auto px-container-padding"><grammarly-extension data-grammarly-shadow-root="true" class="gr_no_print" style="visibility: visible !important; position: absolute; top: 0px; left: 0px; pointer-events: none; margin: 0px; border: 0px; --rem: 16;"></grammarly-extension><grammarly-extension data-grammarly-shadow-root="true" class="gr_no_print" style="visibility: visible !important; position: absolute; top: 0px; left: 0px; pointer-events: none; margin: 0px; border: 0px; --rem: 16;"></grammarly-extension>
+        <div class="max-w-xl flex flex-col items-start gap-lg">
+          <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-light-on-surface-variant">500 Ocean Haven Drive · Abuja</span>
+          <div>
+            <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+              Quiet Mornings by the Gardens
+            </h1>
+            <p data-design-text-token="display-script" class="font-display text-display-script-mobile lg:text-display-script text-light-on-surface-variant mt-xs">
+              in Abuja City</p>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty max-w-md">
+            Forty-two sunlit garden rooms, a heated courtyard pool, and unhurried days in the heart of Abuja.
+          </p>
+          <div class="flex flex-wrap items-center gap-lg pt-sm">
+            <a href="#rooms" class="bg-light-primary text-light-on-primary px-2xl py-lg rounded-sm font-label text-label-btn uppercase transition-opacity duration-state-change hover:opacity-90">
+              <span data-design-text-token="label-btn">Explore Rooms</span>
+            </a>
+            <a href="#experiences" class="inline-flex items-center gap-sm border border-light-primary text-light-primary bg-light-surface/80 px-xl py-lg rounded-sm font-label text-label-btn uppercase transition-colors duration-state-change hover:bg-light-surface">
+              <span class="material-symbols-outlined text-lg" aria-hidden="true">play_circle</span>
+              <span data-design-text-token="label-btn">Explore Grounds</span>
+            </a>
+          </div>
+        </div>
+      <superhuman-go-underlines data-grammarly-shadow-root="true" class="gr_no_print" style="visibility: visible !important; display: contents; --rem: 16;"></superhuman-go-underlines></div>
+    <grammarly-extension-vbars data-grammarly-shadow-root="true" class="gr_no_print" style="visibility: visible !important; display: contents; --rem: 16;"></grammarly-extension-vbars></section>
+
+    <!-- Floating Booking Bar (Desktop 5-col bar overlapping hero; Mobile compact trigger) -->
+    <section id="booking" class="relative z-20 -mt-12 lg:-mt-16 px-container-padding">
+      <div class="max-w-[1200px] mx-auto">
+        <!-- Desktop & Tablet Bar -->
+        <form class="hidden md:grid grid-cols-2 lg:grid-cols-5 gap-xl items-end bg-dark-surface text-dark-on-surface p-xl lg:px-2xl lg:py-xl rounded-md shadow-xl">
+          <label class="flex flex-col gap-xs">
+            <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-dark-on-surface-variant">Check In</span>
+            <div class="flex items-center gap-sm pb-sm border-b border-dark-outline">
+              <span class="material-symbols-outlined text-lg text-muted-gold" aria-hidden="true">calendar_today</span>
+              <input type="text" value="May 24, 2026" class="w-full bg-transparent border-0 p-0 font-body text-body-sm text-dark-on-surface focus:ring-0 tabular-nums">
+            </div>
+          </label>
+
+          <label class="flex flex-col gap-xs">
+            <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-dark-on-surface-variant">Check Out</span>
+            <div class="flex items-center gap-sm pb-sm border-b border-dark-outline">
+              <span class="material-symbols-outlined text-lg text-muted-gold" aria-hidden="true">calendar_today</span>
+              <input type="text" value="May 27, 2026" class="w-full bg-transparent border-0 p-0 font-body text-body-sm text-dark-on-surface focus:ring-0 tabular-nums">
+            </div>
+          </label>
+
+          <label class="flex flex-col gap-xs">
+            <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-dark-on-surface-variant">Guests</span>
+            <div class="flex items-center justify-between gap-sm pb-sm border-b border-dark-outline">
+              <div class="flex items-center gap-sm">
+                <span class="material-symbols-outlined text-lg text-muted-gold" aria-hidden="true">person</span>
+                <select class="bg-transparent border-0 p-0 pr-lg font-body text-body-sm text-dark-on-surface focus:ring-0">
+                  <option class="text-light-on-surface">2 Adults, 0 Children</option>
+                  <option class="text-light-on-surface">2 Adults, 2 Children</option>
+                  <option class="text-light-on-surface">1 Adult, 0 Children</option>
+                </select>
+              </div>
+            </div>
+          </label>
+
+          <label class="flex flex-col gap-xs">
+            <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-dark-on-surface-variant">Rooms</span>
+            <div class="flex items-center justify-between gap-sm pb-sm border-b border-dark-outline">
+              <div class="flex items-center gap-sm">
+                <span class="material-symbols-outlined text-lg text-muted-gold" aria-hidden="true">bed</span>
+                <select class="bg-transparent border-0 p-0 pr-lg font-body text-body-sm text-dark-on-surface focus:ring-0">
+                  <option class="text-light-on-surface">1 Room</option>
+                  <option class="text-light-on-surface">2 Rooms</option>
+                  <option class="text-light-on-surface">1 Garden Villa</option>
+                </select>
+              </div>
+            </div>
+          </label>
+
+          <button type="button" class="md:col-span-2 lg:col-span-1 w-full bg-warm-sand text-on-warm-sand py-lg px-xl rounded-sm font-label text-label-btn uppercase transition-opacity duration-state-change hover:opacity-90">
+            <span data-design-text-token="label-btn">Check Availability</span>
+          </button>
+        </form>
+
+        <!-- Mobile Compact Bar (390px) -->
+        <button id="open-booking-sheet" type="button" class="md:hidden w-full bg-dark-surface text-dark-on-surface p-lg rounded-md shadow-xl flex items-center justify-between gap-md">
+          <div class="flex items-center gap-md text-left">
+            <span class="material-symbols-outlined text-xl text-muted-gold" aria-hidden="true">calendar_today</span>
+            <div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface tabular-nums">May 24 – May 27 · 2 Guests</p>
+              <p data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-dark-on-surface-variant">Tap to change dates</p>
+            </div>
+          </div>
+          <span class="bg-warm-sand text-on-warm-sand px-lg py-sm rounded-sm font-label text-label-btn uppercase">Book</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Five-Icon Feature Strip -->
+    <section class="py-section-mobile lg:py-2xl border-b border-light-outline">
+      <div class="max-w-[1200px] mx-auto px-container-padding grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-xl text-center">
+        <div class="flex flex-col items-center gap-sm">
+          <span class="material-symbols-outlined text-2xl text-muted-gold" aria-hidden="true">park</span>
+          <h2 data-design-text-token="title-sm" class="font-eyebrow text-title-sm uppercase text-light-on-surface">Courtyard Gardens</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Shaded tropical palms &amp; quiet stone walkways</p>
+        </div>
+
+        <div class="flex flex-col items-center gap-sm">
+          <span class="material-symbols-outlined text-2xl text-muted-gold" aria-hidden="true">schedule</span>
+          <h2 data-design-text-token="title-sm" class="font-eyebrow text-title-sm uppercase text-light-on-surface">Check-In from 3:00 PM</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Unhurried arrival with check-out at 11:00 AM</p>
+        </div>
+
+        <div class="flex flex-col items-center gap-sm">
+          <span class="material-symbols-outlined text-2xl text-muted-gold" aria-hidden="true">restaurant</span>
+          <h2 data-design-text-token="title-sm" class="font-eyebrow text-title-sm uppercase text-light-on-surface">Terrace Dining</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Fresh local dishes &amp; candlelit courtyard tables</p>
+        </div>
+
+        <div class="flex flex-col items-center gap-sm">
+          <span class="material-symbols-outlined text-2xl text-muted-gold" aria-hidden="true">spa</span>
+          <h2 data-design-text-token="title-sm" class="font-eyebrow text-title-sm uppercase text-light-on-surface">Open-Air Spa</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Botanical massages in our palm pavilion</p>
+        </div>
+
+        <div class="col-span-2 md:col-span-1 flex flex-col items-center gap-sm">
+          <span class="material-symbols-outlined text-2xl text-muted-gold" aria-hidden="true">room_service</span>
+          <h2 data-design-text-token="title-sm" class="font-eyebrow text-title-sm uppercase text-light-on-surface">24-Hour Front Desk</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Local team on call for airport transfers &amp; tours</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rooms & Suites -->
+    <section id="rooms" class="py-section-mobile lg:py-section">
+      <div class="max-w-[1200px] mx-auto px-container-padding">
+        <div class="flex flex-col items-center text-center gap-sm mb-2xl">
+          <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-light-on-surface-variant">Stay in Style</span>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md-mobile lg:text-headline-md text-light-on-surface">Rooms &amp; Suites</h2>
+          <div class="flex items-center gap-md text-muted-gold pt-xs" aria-hidden="true">
+            <span class="w-10 h-px bg-light-outline"></span>
+            <span class="material-symbols-outlined text-base">eco</span>
+            <span class="w-10 h-px bg-light-outline"></span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-xl items-stretch">
+          <!-- Room 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-variant border border-light-outline rounded-md overflow-hidden shadow-sm flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBd9sul2Vkrby3dRSpHsN1f2XrB_Tm8zFNzf5oJ9n26WLT8zrCctOmouqTaLss8ApipnHW52lJATLBOgUpHtmKOniWSpFLJs9m28RBq1QWiqzA5X-w7yOL-xbYzHnCGdujUYqiPSGI_PEAW-Vdiz30Ba4idfu5CIu6U4eW4R4x1KY7WLzLRu2QvmUKjwUrZnBsNbEW_TZI1cRYl3VtJIwXNkqPZfPUmo24fKXDkXpRYF62KN20l4K0hCQ" alt="Bright Garden View Room with private balcony overlooking the courtyard palms" class="w-full aspect-[16/10] object-cover">
+            <div class="p-xl flex flex-col items-center text-center flex-1 justify-between gap-lg">
+              <div class="space-y-sm">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Garden View Room</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Private balcony overlooking the courtyard gardens with king linen bed.</p>
+              </div>
+              <div class="space-y-lg w-full">
+                <p data-design-text-token="body-sm" class="font-body text-body-sm uppercase tracking-wider text-light-on-surface tabular-nums">From <strong class="text-title-lg font-headline font-semibold">$229</strong> / night</p>
+                <a href="#booking" class="inline-block bg-light-primary text-light-on-primary px-xl py-md rounded-sm font-label text-label-btn uppercase transition-opacity duration-state-change hover:opacity-90">
+                  <span data-design-text-token="label-btn">View Details</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Room 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-variant border border-light-outline rounded-md overflow-hidden shadow-sm flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBIlvX5np625aBMnUICj6OZpT2zWAG2gCnusvlHv3MqJMHMWCfpdxbxKbYerJR3o7VLF1oUbnUb9_a_07vjytZ9Lv96LEGt2MszAQwEj4qeskrY44-O1fObgAbotPJnTZmg3Jt2Wz282X7JA3qPI4Rqa0jJpX5dDsZHlsuPo-r8RGAl8azpcfP-ujuurHb3JUIAf0Dt0bGQcYpjnqD9dwphyRqiVwf5NsPayBi8nDZkFCzPGKIV99ujhtWMEA4" alt="Poolside Suite with private stone terrace steps from the pool" class="w-full aspect-[16/10] object-cover">
+            <div class="p-xl flex flex-col items-center text-center flex-1 justify-between gap-lg">
+              <div class="space-y-sm">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Poolside Suite</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Steps from the pool with private terrace and shaded seating.</p>
+              </div>
+              <div class="space-y-lg w-full">
+                <p data-design-text-token="body-sm" class="font-body text-body-sm uppercase tracking-wider text-light-on-surface tabular-nums">From <strong class="text-title-lg font-headline font-semibold">$429</strong> / night</p>
+                <a href="#booking" class="inline-block bg-light-primary text-light-on-primary px-xl py-md rounded-sm font-label text-label-btn uppercase transition-opacity duration-state-change hover:opacity-90">
+                  <span data-design-text-token="label-btn">View Details</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Room 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-variant border border-light-outline rounded-md overflow-hidden shadow-sm flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAePlifC7ZOjSsCfWv6z-fSOtx9w2xS-3c0jwf3KZUKLk1JrouXwdDfc_dvQFFiBWzyofKQKAE6qn3mXXmxOjXmjfYIOcVvWvoevfwbjfqxfx07i5LLB4LusTdgxs4x-DDxNgAy3B8fd2di1yXP7K-Yu2tI20442RjFh55MfUYafXj4KnYHXzPEZaTuDN8bPFlLjzBy8m5Jar-8By_DEH1DcRDmO6z50qBxHzdSnVfktLun72RHN66fZmBfD6-_1w" alt="Spacious Garden Villa living room with sunlit terrace" class="w-full aspect-[16/10] object-cover">
+            <div class="p-xl flex flex-col items-center text-center flex-1 justify-between gap-lg">
+              <div class="space-y-sm">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Garden Villa</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Two-bedroom private villa with full kitchen and sunlit terrace.</p>
+              </div>
+              <div class="space-y-lg w-full">
+                <p data-design-text-token="body-sm" class="font-body text-body-sm uppercase tracking-wider text-light-on-surface tabular-nums">From <strong class="text-title-lg font-headline font-semibold">$799</strong> / night</p>
+                <a href="#booking" class="inline-block bg-light-primary text-light-on-primary px-xl py-md rounded-sm font-label text-label-btn uppercase transition-opacity duration-state-change hover:opacity-90">
+                  <span data-design-text-token="label-btn">View Details</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="text-center mt-2xl">
+          <a href="#booking" class="inline-block border border-border-outline-btn text-light-on-surface px-2xl py-md rounded-sm font-label text-label-btn uppercase transition-colors duration-state-change hover:bg-light-surface-variant">
+            <span data-design-text-token="label-btn">View All Accommodations</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Asymmetric Split Editorial Band (Breaking Grid Rhythm) -->
+    <section id="dining" class="py-section-mobile lg:py-section bg-light-surface-variant border-y border-light-outline">
+      <div class="max-w-[1200px] mx-auto px-container-padding grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center">
+        <div class="lg:col-span-7">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDQB14Vy9s-tZx3jDDj_f0Frc6kOSnRqDU8Sm1SX9asO0ZIw3xDOQWlzaEuoS8UnaPhr62Y1CxGYtfgq35Drg_Asla9y-uJypFxJ87bM1xspN5A14TAe0Pc-pIYT0VcQaV3vukZAfsom25Fgamc5eaExfFuPM0LLEK4MopSj3eMNUuNzHMty0SCMUXehv8esxA6TSgjyDK2Fxda3IsnJ8TKFFVuNOfXWViqwhk5N1QrihfB_O6rWJgSw_0" alt="Candlelit dinner table set on the garden terrace at dusk at Greatown Hotel and Resort" class="w-full aspect-[16/10] object-cover rounded-md">
+        </div>
+        <div class="lg:col-span-5 flex flex-col items-start gap-lg">
+          <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-light-on-surface-variant">Evening Dining</span>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md-mobile lg:text-headline-md text-light-on-surface">
+            Candlelit Dinner on the Terrace
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Morning espresso by the pool, grilled local specialties at noon, and four-course dinners served under the palms from 6:00 PM to 10:00 PM.
+          </p>
+          <ul class="w-full divide-y divide-light-outline border-y border-light-outline">
+            <li class="py-md flex items-center justify-between text-body-sm">
+              <span class="text-light-on-surface font-medium">Breakfast on the Terrace</span>
+              <span class="text-light-on-surface-variant tabular-nums">7:00 AM – 11:00 AM</span>
+            </li>
+            <li class="py-md flex items-center justify-between text-body-sm">
+              <span class="text-light-on-surface font-medium">Candlelit Courtyard Tables</span>
+              <span class="text-light-on-surface-variant tabular-nums">6:00 PM – 10:00 PM</span>
+            </li>
+          </ul>
+          <a href="#booking" class="border border-border-outline-btn text-light-on-surface px-xl py-md rounded-sm font-label text-label-btn uppercase transition-colors duration-state-change hover:bg-light-surface">
+            <span data-design-text-token="label-btn">Reserve a Table</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experiences (4-Column Tiles with Overlapping Circular Icon Badge) -->
+    <section id="experiences" class="py-section-mobile lg:py-section">
+      <div class="max-w-[1200px] mx-auto px-container-padding">
+        <div class="flex flex-col items-center text-center gap-sm mb-2xl">
+          <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-light-on-surface-variant">Sanctuary &amp; City</span>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md-mobile lg:text-headline-md text-light-on-surface">Experiences</h2>
+          <div class="flex items-center gap-md text-muted-gold pt-xs" aria-hidden="true">
+            <span class="w-10 h-px bg-light-outline"></span>
+            <span class="material-symbols-outlined text-base">eco</span>
+            <span class="w-10 h-px bg-light-outline"></span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-xl">
+          <!-- Tile 1 -->
+          <a href="#booking" class="group text-center block">
+            <div class="relative mb-2xl">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDbhBPqn5l55CCsd2ra5ZliUckTDO1IpK4jOHyEsSK5uYrB5Z1iZCiBqXP8ChSEpW-nM3CpGTUu2_a6SKxYKp5xMJBjBMdQvA98Nv930FVK5jZukv-kjeKAf0WGBb2X6izJEK73_HD2x5aR2A8jVuFko5ADRZo3gg1oUpe4Cw6Zn6Tv5XEniGSZlzsayrVjPly_k0p9cMayMu1fsz_J2b_u3PS5NErzo0ABbpI1u9oooS8ELJfDlK5U" alt="Morning courtyard pool swim at Greatown Hotel and Resort" class="w-full aspect-[16/10] object-cover rounded-md">
+              <div class="w-11 h-11 rounded-full bg-light-surface-variant border border-light-outline shadow-sm flex items-center justify-center absolute left-1/2 -translate-x-1/2 -bottom-5">
+                <span class="material-symbols-outlined text-xl text-muted-gold" aria-hidden="true">pool</span>
+              </div>
+            </div>
+            <h3 data-design-text-token="title-sm" class="font-eyebrow text-title-sm uppercase text-light-on-surface mb-xs">Heated Courtyard Pool</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Quiet morning laps and shaded teak loungers all day.</p>
+          </a>
+
+          <!-- Tile 2 -->
+          <a href="#dining" class="group text-center block">
+            <div class="relative mb-2xl">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDQB14Vy9s-tZx3jDDj_f0Frc6kOSnRqDU8Sm1SX9asO0ZIw3xDOQWlzaEuoS8UnaPhr62Y1CxGYtfgq35Drg_Asla9y-uJypFxJ87bM1xspN5A14TAe0Pc-pIYT0VcQaV3vukZAfsom25Fgamc5eaExfFuPM0LLEK4MopSj3eMNUuNzHMty0SCMUXehv8esxA6TSgjyDK2Fxda3IsnJ8TKFFVuNOfXWViqwhk5N1QrihfB_O6rWJgSw_0" alt="Private sunset terrace dinner table for two" class="w-full aspect-[16/10] object-cover rounded-md">
+              <div class="w-11 h-11 rounded-full bg-light-surface-variant border border-light-outline shadow-sm flex items-center justify-center absolute left-1/2 -translate-x-1/2 -bottom-5">
+                <span class="material-symbols-outlined text-xl text-muted-gold" aria-hidden="true">restaurant</span>
+              </div>
+            </div>
+            <h3 data-design-text-token="title-sm" class="font-eyebrow text-title-sm uppercase text-light-on-surface mb-xs">Terrace Sunset Dining</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Private candlelit tables set under the palms at dusk.</p>
+          </a>
+
+          <!-- Tile 3 -->
+          <a href="#booking" class="group text-center block">
+            <div class="relative mb-2xl">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC0EF5SSbCWJohLFQgpJ4L53emE47w_VDs5NmsWJHF0JEsPOMI7qEGmOLrcxnFaTKlcytbuyjEHV9YcBPAf6eyCYUQ9jnWYpLoUlronK8BXDefnV-r4RrPS0gKWtbv1V_Hkp-cXGHV5BVXKehRFjejfHFUQrqURJi2QCXeF0wHmLKJ9fT3SCKZQLg0JiOeoy3Z50XUmP7HDm8-MQEcf9s1Od_ky2bujdPrevTl9lihamLI5g343z4rGkA" alt="Open-air garden spa pavilion with natural linen massage table" class="w-full aspect-[16/10] object-cover rounded-md">
+              <div class="w-11 h-11 rounded-full bg-light-surface-variant border border-light-outline shadow-sm flex items-center justify-center absolute left-1/2 -translate-x-1/2 -bottom-5">
+                <span class="material-symbols-outlined text-xl text-muted-gold" aria-hidden="true">spa</span>
+              </div>
+            </div>
+            <h3 data-design-text-token="title-sm" class="font-eyebrow text-title-sm uppercase text-light-on-surface mb-xs">Open-Air Spa</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Botanical body treatments under shaded palms.</p>
+          </a>
+
+          <!-- Tile 4 -->
+          <a href="#booking" class="group text-center block">
+            <div class="relative mb-2xl">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAbA-yUrs_tBCL-An8zDvow9x3qAfT1_Fix1N6GTmOdtRKIedcg7wrBgNBxIOHAGCAzcpqKaTMEMBsJIr9T1UgX3kgp9gwZ7gNEGOtMai6YXjg5E9h0flIOaLJHV7qZpBBd6e1pWHzC6_qczMdAIGhO1Iv4ZPlCLWFMI5_x9dXAzJJSdq8vhGwjiQ93sSViA4xz2CImCVeeeEYlFv4PLvCwJj0EzpZy8gMXAEUMDWD0AD_ZmKO9" alt="Guided afternoon excursion to Abuja hills and lakes" class="w-full aspect-[16/10] object-cover rounded-md">
+              <div class="w-11 h-11 rounded-full bg-light-surface-variant border border-light-outline shadow-sm flex items-center justify-center absolute left-1/2 -translate-x-1/2 -bottom-5">
+                <span class="material-symbols-outlined text-xl text-muted-gold" aria-hidden="true">landscape</span>
+              </div>
+            </div>
+            <h3 data-design-text-token="title-sm" class="font-eyebrow text-title-sm uppercase text-light-on-surface mb-xs">Abuja Hills Excursion</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Private afternoon drives to Zuma Rock and Usman Dam.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guest Testimonials -->
+    <section id="reviews" class="py-section-mobile lg:py-section bg-light-surface-variant border-t border-light-outline">
+      <div class="max-w-[1200px] mx-auto px-container-padding">
+        <div class="flex flex-col items-center text-center gap-sm mb-2xl">
+          <span data-design-text-token="eyebrow" class="font-eyebrow text-eyebrow uppercase text-light-on-surface-variant">Guest Notes</span>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md-mobile lg:text-headline-md text-light-on-surface">Stays Remembered</h2>
+          <div class="flex items-center gap-md text-muted-gold pt-xs" aria-hidden="true">
+            <span class="w-10 h-px bg-light-outline"></span>
+            <span class="material-symbols-outlined text-base">eco</span>
+            <span class="w-10 h-px bg-light-outline"></span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-xl items-stretch">
+          <article class="bg-light-surface border border-light-outline rounded-md p-xl flex flex-col justify-between gap-lg">
+            <div class="flex gap-md items-start">
+              <span class="font-headline text-headline-md text-muted-gold leading-none select-none" aria-hidden="true">“</span>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant pt-xs">
+                Our Poolside Suite opened straight onto the terrace. Quiet mornings, warm staff, and the best breakfast we have had in Abuja.
+              </p>
+            </div>
+            <footer class="flex items-center justify-between pt-sm">
+              <div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Claire &amp; Thomas R.</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Lagos, Nigeria · 5 nights</p>
+              </div>
+              <div class="flex items-center gap-0.5 text-star-yellow" aria-label="5 out of 5 stars">
+                <span class="material-symbols-outlined star-filled text-base" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined star-filled text-base" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined star-filled text-base" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined star-filled text-base" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined star-filled text-base" aria-hidden="true">star</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="bg-light-surface border border-light-outline rounded-md p-xl flex flex-col justify-between gap-lg">
+            <div class="flex gap-md items-start">
+              <span class="font-headline text-headline-md text-muted-gold leading-none select-none" aria-hidden="true">“</span>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant pt-xs">
+                We booked the Garden Villa for four nights with our kids. Having a full kitchen and steps-away pool access made everything effortless.
+              </p>
+            </div>
+            <footer class="flex items-center justify-between pt-sm">
+              <div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">David M.</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">London, UK · 4 nights</p>
+              </div>
+              <div class="flex items-center gap-0.5 text-star-yellow" aria-label="5 out of 5 stars">
+                <span class="material-symbols-outlined star-filled text-base" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined star-filled text-base" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined star-filled text-base" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined star-filled text-base" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined star-filled text-base" aria-hidden="true">star</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="bg-light-surface border border-light-outline rounded-md p-xl flex flex-col justify-between gap-lg">
+            <div class="flex gap-md items-start">
+              <span class="font-headline text-headline-md text-muted-gold leading-none select-none" aria-hidden="true">“</span>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant pt-xs">
+                Booked on my phone in under two minutes. Real pricing upfront, no hidden fee surprises, and golden hour by the pool is unforgettable.
+              </p>
+            </div>
+            <footer class="flex items-center justify-between pt-sm">
+              <div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Hannah L.</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Accra, Ghana · 3 nights</p>
+              </div>
+              <div class="flex items-center gap-0.5 text-star-yellow" aria-label="5 out of 5 stars">
+                <span class="material-symbols-outlined star-filled text-base" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined star-filled text-base" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined star-filled text-base" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined star-filled text-base" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined star-filled text-base" aria-hidden="true">star</span>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dark-Green CTA Band Over Photo -->
+    <section class="relative py-section-mobile lg:py-section overflow-hidden bg-dark-surface text-dark-on-surface">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrC1cwlKoHu0y5K3019yxEHRVQz-7pk40J_8jge3_jZ7uSLNersafStqSwftTDzwKNjG_2KEGfjcTHp40JUTr73VybYmqrEHBjgGKlBeo3byNC7fxdToOYVjM83vz9s7VFPIQsU9bFtVMsG_ls6Ub4PHzRHWNeJIKXcAEzxFsTYeaIyb-ON8xmwratQpfrOhXLiP_IfxlZiGqp-JIMfDCPdxDaRiinQcgklVQqYIGm3culcsjX8EoSf91sh-" alt="Greatown courtyard pool at twilight" class="absolute inset-0 w-full h-full object-cover opacity-35">
+      <div class="absolute inset-0 bg-gradient-to-r from-dark-surface/95 via-dark-surface/80 to-dark-surface/60"></div>
+
+      <div class="relative z-10 max-w-[1200px] mx-auto px-container-padding flex flex-col md:flex-row md:items-center md:justify-between gap-2xl">
+        <div class="max-w-lg space-y-md">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md-mobile lg:text-headline-md text-dark-on-surface">
+            Plan Your Abuja Stay
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+            Book direct for our lowest nightly rates starting at $229 / night, with check-in from 3:00 PM and breakfast on the terrace.
+          </p>
+        </div>
+        <div>
+          <a href="#booking" class="inline-block bg-warm-sand text-on-warm-sand px-2xl py-lg rounded-sm font-label text-label-btn uppercase transition-opacity duration-state-change hover:opacity-90">
+            <span data-design-text-token="label-btn">Book Your Stay</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Four-Column Footer -->
+  <footer id="contact" class="bg-dark-surface text-dark-on-surface border-t border-dark-outline">
+    <div class="max-w-[1200px] mx-auto px-container-padding py-section-mobile lg:py-section grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-2xl">
+      <!-- Column 1: Brand & Address -->
+      <div class="space-y-lg">
+        <div class="flex items-center gap-md">
+          <span class="material-symbols-outlined text-2xl text-muted-gold" aria-hidden="true">spa</span>
+          <div>
+            <p class="font-headline text-title-lg leading-none text-dark-on-surface">Greatown</p>
+            <p class="font-eyebrow text-eyebrow uppercase text-warm-sand mt-1">Hotel &amp; Resort</p>
+          </div>
+        </div>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+          500 Ocean Haven Drive<br>
+          Abuja, FCT 900211<br>
+          +234 (0) 9 555 0123
+        </p>
+      </div>
+
+      <!-- Column 2: Quick Links -->
+      <div class="space-y-md">
+        <h3 data-design-text-token="title-sm" class="font-eyebrow text-title-sm uppercase text-warm-sand">Resort</h3>
+        <ul class="space-y-sm font-body text-body-sm text-dark-on-surface-variant">
+          <li><a href="#rooms" class="hover:text-dark-on-surface transition-colors">Rooms &amp; Suites</a></li>
+          <li><a href="#experiences" class="hover:text-dark-on-surface transition-colors">Garden Experiences</a></li>
+          <li><a href="#dining" class="hover:text-dark-on-surface transition-colors">Terrace Dining</a></li>
+          <li><a href="#reviews" class="hover:text-dark-on-surface transition-colors">Guest Reviews</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Hours & Policies -->
+      <div class="space-y-md">
+        <h3 data-design-text-token="title-sm" class="font-eyebrow text-title-sm uppercase text-warm-sand">Hours</h3>
+        <ul class="space-y-sm font-body text-body-sm text-dark-on-surface-variant tabular-nums">
+          <li>Check-in: 3:00 PM</li>
+          <li>Check-out: 11:00 AM</li>
+          <li>Front Desk: 24 Hours</li>
+          <li>Dining: 7:00 AM – 10:00 PM</li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Newsletter -->
+      <div class="space-y-md">
+        <h3 data-design-text-token="title-sm" class="font-eyebrow text-title-sm uppercase text-warm-sand">Seasonal Notes</h3>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+          Receive seasonal rate openings and Abuja dining events.
+        </p>
+        <form class="flex flex-col gap-sm">
+          <input type="email" placeholder="Your email address" aria-label="Email address" class="w-full bg-dark-surface-variant border border-dark-outline rounded-sm px-md py-md font-body text-body-sm text-dark-on-surface placeholder:text-dark-on-surface-variant focus:border-warm-sand focus:ring-0">
+          <button type="button" class="w-full bg-warm-sand text-on-warm-sand py-md px-xl rounded-sm font-label text-label-btn uppercase transition-opacity duration-state-change hover:opacity-90">
+            <span data-design-text-token="label-btn">Subscribe</span>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="border-t border-dark-outline">
+      <div class="max-w-[1200px] mx-auto px-container-padding py-lg flex flex-col sm:flex-row items-center justify-between gap-md font-body text-body-sm text-dark-on-surface-variant">
+        <p>© 2026 Greatown Hotel &amp; Resort. All rights reserved.</p>
+        <div class="flex items-center gap-lg">
+          <a href="#top" class="hover:text-dark-on-surface">Privacy Policy</a>
+          <a href="#top" class="hover:text-dark-on-surface">Terms of Stay</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Booking Bottom Sheet -->
+  <div id="booking-sheet" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-end md:hidden" role="dialog" aria-modal="true" aria-label="Select dates and guests">
+    <div class="w-full bg-dark-surface text-dark-on-surface rounded-t-xl p-2xl space-y-xl">
+      <div class="flex items-center justify-between">
+        <h2 class="font-headline text-title-lg text-dark-on-surface">Plan Your Stay</h2>
+        <button id="close-booking-sheet" type="button" aria-label="Close booking sheet" class="w-9 h-9 rounded-full border border-dark-outline flex items-center justify-center text-dark-on-surface">
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="space-y-lg">
+        <label class="block space-y-xs">
+          <span class="font-eyebrow text-eyebrow uppercase text-dark-on-surface-variant">Check In — Check Out</span>
+          <input type="text" value="May 24 – May 27, 2026 (3 nights)" class="w-full bg-dark-surface-variant border border-dark-outline rounded-sm px-md py-md text-body-sm text-dark-on-surface tabular-nums">
+        </label>
+        <label class="block space-y-xs">
+          <span class="font-eyebrow text-eyebrow uppercase text-dark-on-surface-variant">Guests &amp; Rooms</span>
+          <select class="w-full bg-dark-surface-variant border border-dark-outline rounded-sm px-md py-md text-body-sm text-dark-on-surface">
+            <option>2 Adults, 0 Children · 1 Room</option>
+            <option>2 Adults, 2 Children · 1 Suite</option>
+            <option>4 Adults · Garden Villa</option>
+          </select>
+        </label>
+      </div>
+      <button type="button" id="sheet-submit" class="w-full bg-warm-sand text-on-warm-sand py-lg rounded-sm font-label text-label-btn uppercase">
+        Check Availability
+      </button>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var header = document.getElementById('site-header');
+      var menuBtn = document.getElementById('mobile-menu-btn');
+      var menu = document.getElementById('mobile-menu');
+      var openSheet = document.getElementById('open-booking-sheet');
+      var closeSheet = document.getElementById('close-booking-sheet');
+      var sheet = document.getElementById('booking-sheet');
+      var sheetSubmit = document.getElementById('sheet-submit');
+
+      window.addEventListener('scroll', function () {
+        if (window.scrollY > 40) {
+          header.classList.add('lg:bg-light-surface', 'lg:border-light-outline', 'lg:shadow-sm');
+          header.classList.remove('lg:bg-transparent', 'lg:border-transparent');
+        } else {
+          header.classList.remove('lg:bg-light-surface', 'lg:border-light-outline', 'lg:shadow-sm');
+          header.classList.add('lg:bg-transparent', 'lg:border-transparent');
+        }
+      });
+
+      if (menuBtn && menu) {
+        menuBtn.addEventListener('click', function () {
+          menu.classList.toggle('hidden');
+        });
+      }
+      if (openSheet && sheet) {
+        openSheet.addEventListener('click', function () {
+          sheet.classList.remove('hidden');
+        });
+      }
+      if (closeSheet && sheet) {
+        closeSheet.addEventListener('click', function () {
+          sheet.classList.add('hidden');
+        });
+      }
+      if (sheetSubmit && sheet) {
+        sheetSubmit.addEventListener('click', function () {
+          sheet.classList.add('hidden');
+          document.getElementById('rooms').scrollIntoView({ behavior: 'smooth' });
+        });
+      }
+    })();
+  </script>
+
+
+<grammarly-desktop-integration data-grammarly-shadow-root="true" style="visibility: visible !important;"></grammarly-desktop-integration><grammarly-popups data-grammarly-shadow-root="true" class="gr_no_print" style="visibility: visible !important; --rem: 16;"></grammarly-popups><grammarly-anchored-card-view role="presentation" data-grammarly-ignore-keyboard-events="true" style="pointer-events: none; z-index: 2147483646; --rem: 16;" data-grammarly-shadow-root="true" class="gr_no_print"></grammarly-anchored-card-view><grammarly-extension-vbar-card data-grammarly-shadow-root="true" class="gr_no_print" style="visibility: visible !important; --rem: 16;"></grammarly-extension-vbar-card><grammarly-extension-vbars-feedback-form data-grammarly-shadow-root="true" class="gr_no_print" style="visibility: visible !important; --rem: 16;"></grammarly-extension-vbars-feedback-form><superhuman-go-underline-card data-grammarly-shadow-root="true" class="gr_no_print" style="visibility: visible !important; --rem: 16;"></superhuman-go-underline-card></body></html>
